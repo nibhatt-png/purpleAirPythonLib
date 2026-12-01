@@ -1,13 +1,13 @@
 # purpleair-lilaq
 
-Python helpers for getting, cleaning, and plotting [PurpleAir](https://www2.purpleair.com/) air quality data, made at the LILAQ Lab.
+Python helpers for getting, cleaning, and plotting [PurpleAir](https://www2.purpleair.com/) air quality data, made by the LILAQ lab.
 
 With a few lines of code you can:
 
 - Get current and past PM2.5 readings from PurpleAir sensors
 - Find all sensors near a location
 - Turn PurpleAir responses into clean, time-sorted pandas tables
-- Apply the EPA US-wide correction to raw PurpleAir PM2.5 (Barkjohn et al. 2021)
+- Apply the EPA US-wide correction to raw PurpleAir PM2.5 (formula used by Barkjohn et al. 2021)
 - Convert PM2.5 to the US EPA Air Quality Index (AQI)
 - Flag bad readings and calculate daily averages
 - Plot PM2.5 over time and map sensors colored by AQI
@@ -28,7 +28,7 @@ cd purpleAirPythonLib
 pip install -e .
 ```
 
-This also installs what it needs (`requests`, `pandas`, `matplotlib`, `folium`).
+This also installs the required libraries (`requests`, `pandas`, `matplotlib`, `folium`).
 
 **2. Requires Python 3.9 or newer.**
 
@@ -38,7 +38,7 @@ Sign up at [develop.purpleair.com](https://develop.purpleair.com/) and create a 
 
 **4. Give the library your key**
 
-The safest way is to store it on your computer so it never appears in your code:
+The safest way is to store it on your computer in a .env file so it never appears in your code:
 
 ```bash
 export PURPLEAIR_API_KEY="your-read-key"        # Mac / Linux
@@ -144,14 +144,8 @@ python testing.py
 
 It runs every function on real data and prints the results. Each module also has a quick offline check, e.g. `python -m purpleair_lilaq.data`.
 
-## Citation
+## Citations
 
 The PM2.5 correction in `correct_pm25` and `add_corrected_column` comes from:
 
 > Barkjohn, K. K., Gantt, B., & Clements, A. L. (2021). Development and application of a United States-wide correction for PM2.5 data collected with the PurpleAir sensor. *Atmospheric Measurement Techniques*, 14(6), 4617–4637. https://doi.org/10.5194/amt-14-4617-2021
-
-If you use the corrected values in published work, please cite that paper.
-
-## License
-
-MIT. See [LICENSE](LICENSE).
