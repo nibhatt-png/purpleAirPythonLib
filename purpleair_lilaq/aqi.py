@@ -1,5 +1,5 @@
 """
-aqi.py - Convert PM2.5 concentrations to the US EPA Air Quality Index (AQI).
+purpleair_lilaq.aqi - Convert PM2.5 concentrations to the US EPA Air Quality Index (AQI).
 
 Uses the EPA PM2.5 breakpoints updated in 2024 (Good ends at 9.0 µg/m³).
 """

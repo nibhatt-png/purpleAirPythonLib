@@ -1,8 +1,8 @@
 """
-plotting.py - Charts and maps for PurpleAir data.
+purpleair_lilaq.plotting - Charts and maps for PurpleAir data.
 
 Example:
-    from plotting import plot_history, map_sensors
+    from purpleair_lilaq import plot_history, map_sensors
 
     plot_history(history_df, pm25_column="pm2.5_atm")
     map_sensors(sensors_df).save("sensors_map.html")
@@ -11,7 +11,7 @@ Example:
 import matplotlib.pyplot as plt
 import folium
 
-from aqi import PM25_BREAKPOINTS, pm25_to_aqi, aqi_category
+from .aqi import PM25_BREAKPOINTS, pm25_to_aqi, aqi_category
 
 # Official EPA colors for each AQI category
 AQI_COLORS = {
@@ -68,7 +68,9 @@ def map_sensors(df, pm25_column="pm2.5", zoom_start=12):
     otherwise do .save("map.html") and open the file.
     """
     center = [df["latitude"].mean(), df["longitude"].mean()]
-    m = folium.Map(location=center, zoom_start=zoom_start)
+    # Esri street map tiles: free, no key, and they work when the map is
+    # opened as a local file (OpenStreetMap's own servers block that).
+    m = folium.Map(location=center, zoom_start=zoom_start, tiles="Esri.WorldStreetMap")
 
     for _, row in df.iterrows():
         aqi = pm25_to_aqi(row[pm25_column])

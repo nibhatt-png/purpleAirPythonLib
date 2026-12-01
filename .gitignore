@@ -2,3 +2,14 @@
 
 #Ignore vscode AI rules
 .github/instructions/codacy.instructions.md
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.venv/
+
+# Secrets
+.env

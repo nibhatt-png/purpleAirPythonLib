@@ -1,9 +1,9 @@
 """
-data.py - Turn PurpleAir responses into clean pandas tables.
+purpleair_lilaq.data - Turn PurpleAir responses into clean pandas tables.
 
 Example:
-    from client import PurpleAirClient
-    from data import to_dataframe, clean_history, add_aqi_column
+    from purpleair_lilaq import PurpleAirClient
+    from purpleair_lilaq import to_dataframe, clean_history, add_aqi_column
 
     pa = PurpleAirClient()
     raw = pa.get_history(12345, start, end)
@@ -13,7 +13,7 @@ Example:
 
 import pandas as pd
 
-from aqi import pm25_to_aqi, aqi_category
+from .aqi import pm25_to_aqi, aqi_category
 
 
 def to_dataframe(response):
@@ -76,13 +76,15 @@ def daily_average(df, pm25_column="pm2.5_atm", min_hours=18):
     return daily.reset_index()
 
 
-def check_channels(df, a_column="pm2.5_atm_a", b_column="pm2.5_atm_b"):
+def check_channels(df, a_column="pm2.5_atm_a", b_column="pm2.5_atm_b", max_percent=70):
     """
     Each PurpleAir sensor has two laser counters, A and B.
     If they disagree a lot, the reading is probably bad.
 
     A row is flagged as bad when the channels differ by MORE than
-    5 µg/m³ AND by MORE than 70% (the rule EPA used for its PurpleAir work).
+    5 µg/m³ AND by MORE than max_percent.
+      max_percent=70 for hourly data  (Barkjohn et al. 2022)
+      max_percent=61 for daily data   (Barkjohn et al. 2021)
 
     Adds columns:
       "pm25_ab_avg"    - average of A and B
@@ -97,7 +99,52 @@ def check_channels(df, a_column="pm2.5_atm_a", b_column="pm2.5_atm_b"):
     percent_diff = (diff / avg.where(avg != 0)).fillna(0) * 100
 
     df["pm25_ab_avg"] = avg.round(1)
-    df["channels_agree"] = ~((diff > 5) & (percent_diff > 70))
+    df["channels_agree"] = ~((diff > 5) & (percent_diff > max_percent))
+    return df
+
+
+def correct_pm25(pm25_cf1, humidity):
+    """
+    EPA US-wide correction for one PurpleAir reading (Barkjohn et al. 2021):
+
+        PM2.5 = 0.524 * PA_cf1 - 0.0862 * RH + 5.75
+
+    pm25_cf1 - PurpleAir PM2.5 "cf_1" value (ideally the average of channels A and B)
+    humidity - the PurpleAir's own humidity reading, in %
+
+    - Missing or impossible humidity (outside 0-100%, e.g. the 255% glitch)
+      is replaced with 50%, as the paper suggests.
+    - Results below 0 are set to 0.
+    - Returns None if pm25_cf1 is missing.
+    - Built for normal air; less accurate in heavy wildfire smoke
+      (raw cf_1 above about 570).
+    """
+    if pm25_cf1 is None or pd.isna(pm25_cf1):
+        return None
+    if humidity is None or pd.isna(humidity) or not 0 <= humidity <= 100:
+        humidity = 50
+
+    corrected = 0.524 * pm25_cf1 - 0.0862 * humidity + 5.75
+    return round(max(corrected, 0.0), 1)
+
+
+def add_corrected_column(df, a_column="pm2.5_cf_1_a", b_column="pm2.5_cf_1_b",
+                         humidity_column="humidity"):
+    """
+    Add a "pm25_corrected" column using the EPA correction.
+    Averages channels A and B first, like the paper does.
+
+    To get these fields, ask for them:
+      pa.get_history(..., fields=["pm2.5_cf_1_a", "pm2.5_cf_1_b", "humidity"])
+
+    Then use the new column with the other functions, e.g.
+      add_aqi_column(df, pm25_column="pm25_corrected")
+    """
+    df = df.copy()
+    pa_cf1 = (df[a_column] + df[b_column]) / 2
+    df["pm25_corrected"] = [
+        correct_pm25(pm, rh) for pm, rh in zip(pa_cf1, df[humidity_column])
+    ]
     return df
 
 

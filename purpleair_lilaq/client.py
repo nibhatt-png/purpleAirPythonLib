@@ -1,12 +1,12 @@
 """
-client.py - Talk to the PurpleAir API.
+purpleair_lilaq.client - Talk to the PurpleAir API.
 
 Set your API key once in the terminal before running Python:
     export PURPLEAIR_API_KEY="your-read-key-here"     (Mac)
     setx PURPLEAIR_API_KEY "your-read-key-here"       (Windows, then reopen terminal)
 
 Then:
-    from client import PurpleAirClient
+    from purpleair_lilaq import PurpleAirClient
     pa = PurpleAirClient()
     print(pa.get_sensor(12345))
 """
