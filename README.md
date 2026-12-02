@@ -47,7 +47,6 @@ setx PURPLEAIR_API_KEY "your-read-key"          # Windows (then reopen the termi
 
 Or pass it in directly: `PurpleAirClient(api_key="your-read-key")`.
 
-> ⚠️ Never push your API key to GitHub.
 
 ## Quick start
 
