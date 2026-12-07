@@ -10,6 +10,6 @@ __pycache__/
 build/
 dist/
 .venv/
-
+cache/
 # Secrets
 .env

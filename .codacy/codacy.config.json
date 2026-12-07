@@ -7,9 +7,9 @@
     "repositoryId": null,
     "repositoryName": null,
     "createdAt": "2026-10-13T20:31:26.013Z",
-    "updatedAt": "2026-11-04T02:00:42.481Z",
+    "updatedAt": "2026-12-07T23:52:46.764Z",
     "languages": [
-      "JSON",
+      "HTML",
       "Markdown",
       "Python"
     ]
@@ -50,9 +50,6 @@
         },
         {
           "patternId": "Ruff_B012_jump-statement-in-finally"
-        },
-        {
-          "patternId": "Ruff_B013_redundant-tuple-in-exception-handler"
         },
         {
           "patternId": "Ruff_B014_duplicate-handler-exception"
@@ -124,181 +121,16 @@
           "patternId": "Ruff_B039_mutable-contextvar-default"
         },
         {
-          "patternId": "Ruff_B901_return-in-generator"
-        },
-        {
-          "patternId": "Ruff_B903_class-as-data-structure"
-        },
-        {
           "patternId": "Ruff_B904_raise-without-from-inside-except"
         },
         {
           "patternId": "Ruff_B905_zip-without-explicit-strict"
         },
         {
-          "patternId": "Ruff_B909_loop-iterator-mutation"
-        },
-        {
           "patternId": "Ruff_B911_batched-without-explicit-strict"
         },
         {
           "patternId": "Ruff_C901_complex-structure"
-        },
-        {
-          "patternId": "Ruff_E101_mixed-spaces-and-tabs"
-        },
-        {
-          "patternId": "Ruff_E111_indentation-with-invalid-multiple"
-        },
-        {
-          "patternId": "Ruff_E112_no-indented-block"
-        },
-        {
-          "patternId": "Ruff_E113_unexpected-indentation"
-        },
-        {
-          "patternId": "Ruff_E114_indentation-with-invalid-multiple-comment"
-        },
-        {
-          "patternId": "Ruff_E115_no-indented-block-comment"
-        },
-        {
-          "patternId": "Ruff_E116_unexpected-indentation-comment"
-        },
-        {
-          "patternId": "Ruff_E117_over-indented"
-        },
-        {
-          "patternId": "Ruff_E201_whitespace-after-open-bracket"
-        },
-        {
-          "patternId": "Ruff_E202_whitespace-before-close-bracket"
-        },
-        {
-          "patternId": "Ruff_E203_whitespace-before-punctuation"
-        },
-        {
-          "patternId": "Ruff_E204_whitespace-after-decorator"
-        },
-        {
-          "patternId": "Ruff_E211_whitespace-before-parameters"
-        },
-        {
-          "patternId": "Ruff_E221_multiple-spaces-before-operator"
-        },
-        {
-          "patternId": "Ruff_E222_multiple-spaces-after-operator"
-        },
-        {
-          "patternId": "Ruff_E223_tab-before-operator"
-        },
-        {
-          "patternId": "Ruff_E224_tab-after-operator"
-        },
-        {
-          "patternId": "Ruff_E225_missing-whitespace-around-operator"
-        },
-        {
-          "patternId": "Ruff_E226_missing-whitespace-around-arithmetic-operator"
-        },
-        {
-          "patternId": "Ruff_E227_missing-whitespace-around-bitwise-or-shift-operator"
-        },
-        {
-          "patternId": "Ruff_E228_missing-whitespace-around-modulo-operator"
-        },
-        {
-          "patternId": "Ruff_E231_missing-whitespace"
-        },
-        {
-          "patternId": "Ruff_E241_multiple-spaces-after-comma"
-        },
-        {
-          "patternId": "Ruff_E242_tab-after-comma"
-        },
-        {
-          "patternId": "Ruff_E251_unexpected-spaces-around-keyword-parameter-equals"
-        },
-        {
-          "patternId": "Ruff_E252_missing-whitespace-around-parameter-equals"
-        },
-        {
-          "patternId": "Ruff_E261_too-few-spaces-before-inline-comment"
-        },
-        {
-          "patternId": "Ruff_E262_no-space-after-inline-comment"
-        },
-        {
-          "patternId": "Ruff_E265_no-space-after-block-comment"
-        },
-        {
-          "patternId": "Ruff_E266_multiple-leading-hashes-for-block-comment"
-        },
-        {
-          "patternId": "Ruff_E271_multiple-spaces-after-keyword"
-        },
-        {
-          "patternId": "Ruff_E272_multiple-spaces-before-keyword"
-        },
-        {
-          "patternId": "Ruff_E273_tab-after-keyword"
-        },
-        {
-          "patternId": "Ruff_E274_tab-before-keyword"
-        },
-        {
-          "patternId": "Ruff_E275_missing-whitespace-after-keyword"
-        },
-        {
-          "patternId": "Ruff_E301_blank-line-between-methods"
-        },
-        {
-          "patternId": "Ruff_E302_blank-lines-top-level"
-        },
-        {
-          "patternId": "Ruff_E303_too-many-blank-lines"
-        },
-        {
-          "patternId": "Ruff_E304_blank-line-after-decorator"
-        },
-        {
-          "patternId": "Ruff_E305_blank-lines-after-function-or-class"
-        },
-        {
-          "patternId": "Ruff_E306_blank-lines-before-nested-definition"
-        },
-        {
-          "patternId": "Ruff_E401_multiple-imports-on-one-line"
-        },
-        {
-          "patternId": "Ruff_E402_module-import-not-at-top-of-file"
-        },
-        {
-          "patternId": "Ruff_E501_line-too-long"
-        },
-        {
-          "patternId": "Ruff_E502_redundant-backslash"
-        },
-        {
-          "patternId": "Ruff_E701_multiple-statements-on-one-line-colon"
-        },
-        {
-          "patternId": "Ruff_E702_multiple-statements-on-one-line-semicolon"
-        },
-        {
-          "patternId": "Ruff_E703_useless-semicolon"
-        },
-        {
-          "patternId": "Ruff_E711_none-comparison"
-        },
-        {
-          "patternId": "Ruff_E712_true-false-comparison"
-        },
-        {
-          "patternId": "Ruff_E713_not-in-test"
-        },
-        {
-          "patternId": "Ruff_E714_not-is-test"
         },
         {
           "patternId": "Ruff_E721_type-comparison"
@@ -308,15 +140,6 @@
         },
         {
           "patternId": "Ruff_E731_lambda-assignment"
-        },
-        {
-          "patternId": "Ruff_E741_ambiguous-variable-name"
-        },
-        {
-          "patternId": "Ruff_E742_ambiguous-class-name"
-        },
-        {
-          "patternId": "Ruff_E743_ambiguous-function-name"
         },
         {
           "patternId": "Ruff_E902_io-error"
@@ -430,45 +253,6 @@
           "patternId": "Ruff_S324_hashlib-insecure-hash-function"
         },
         {
-          "patternId": "Ruff_S401_suspicious-telnetlib-import"
-        },
-        {
-          "patternId": "Ruff_S402_suspicious-ftplib-import"
-        },
-        {
-          "patternId": "Ruff_S403_suspicious-pickle-import"
-        },
-        {
-          "patternId": "Ruff_S404_suspicious-subprocess-import"
-        },
-        {
-          "patternId": "Ruff_S405_suspicious-xml-etree-import"
-        },
-        {
-          "patternId": "Ruff_S406_suspicious-xml-sax-import"
-        },
-        {
-          "patternId": "Ruff_S407_suspicious-xml-expat-import"
-        },
-        {
-          "patternId": "Ruff_S408_suspicious-xml-minidom-import"
-        },
-        {
-          "patternId": "Ruff_S409_suspicious-xml-pulldom-import"
-        },
-        {
-          "patternId": "Ruff_S411_suspicious-xmlrpc-import"
-        },
-        {
-          "patternId": "Ruff_S412_suspicious-httpoxy-import"
-        },
-        {
-          "patternId": "Ruff_S413_suspicious-pycrypto-import"
-        },
-        {
-          "patternId": "Ruff_S415_suspicious-pyghmi-import"
-        },
-        {
           "patternId": "Ruff_S501_request-with-no-cert-validation"
         },
         {
@@ -538,22 +322,43 @@
           "patternId": "Ruff_S702_mako-templates"
         },
         {
-          "patternId": "Ruff_W191_tab-indentation"
-        },
-        {
-          "patternId": "Ruff_W292_missing-newline-at-end-of-file"
-        },
-        {
-          "patternId": "Ruff_W293_blank-line-with-whitespace"
-        },
-        {
-          "patternId": "Ruff_W391_too-many-newlines-at-end-of-file"
-        },
-        {
-          "patternId": "Ruff_W505_doc-line-too-long"
-        },
-        {
           "patternId": "Ruff_W605_invalid-escape-sequence"
+        },
+        {
+          "patternId": "Ruff_PD002_pandas-use-of-inplace-argument"
+        },
+        {
+          "patternId": "Ruff_PD003_pandas-use-of-dot-is-null"
+        },
+        {
+          "patternId": "Ruff_PD004_pandas-use-of-dot-not-null"
+        },
+        {
+          "patternId": "Ruff_PD007_pandas-use-of-dot-ix"
+        },
+        {
+          "patternId": "Ruff_PD008_pandas-use-of-dot-at"
+        },
+        {
+          "patternId": "Ruff_PD009_pandas-use-of-dot-iat"
+        },
+        {
+          "patternId": "Ruff_PD010_pandas-use-of-dot-pivot-or-unstack"
+        },
+        {
+          "patternId": "Ruff_PD011_pandas-use-of-dot-values"
+        },
+        {
+          "patternId": "Ruff_PD012_pandas-use-of-dot-read-table"
+        },
+        {
+          "patternId": "Ruff_PD013_pandas-use-of-dot-stack"
+        },
+        {
+          "patternId": "Ruff_PD015_pandas-use-of-pd-merge"
+        },
+        {
+          "patternId": "Ruff_PD101_pandas-nunique-constant-series-check"
         }
       ]
     },
@@ -764,13 +569,22 @@
           "patternId": "Semgrep_python_pyramid_rule-pyramid-csrf-origin-check"
         },
         {
-          "patternId": "Semgrep_json.aws.security.public-s3-bucket.public-s3-bucket"
+          "patternId": "Semgrep_python.requests.best-practice.use-raise-for-status.use-raise-for-status"
         },
         {
-          "patternId": "Semgrep_json.aws.security.public-s3-policy-statement.public-s3-policy-statement"
+          "patternId": "Semgrep_python.requests.best-practice.use-request-json-shortcut.python.requests.best-practice.use-request-json-shortcut"
         },
         {
-          "patternId": "Semgrep_json.aws.security.wildcard-assume-role.wildcard-assume-role"
+          "patternId": "Semgrep_python.requests.best-practice.use-response-json-shortcut.python.requests.best-practice.use-response-json-shortcut"
+        },
+        {
+          "patternId": "Semgrep_python.requests.best-practice.use-timeout.use-timeout"
+        },
+        {
+          "patternId": "Semgrep_python.requests.security.disabled-cert-validation.disabled-cert-validation"
+        },
+        {
+          "patternId": "Semgrep_python.requests.security.no-auth-over-http.no-auth-over-http"
         }
       ]
     },
@@ -965,6 +779,12 @@
         },
         {
           "patternId": "Bandit_B704"
+        },
+        {
+          "patternId": "Bandit_B113"
+        },
+        {
+          "patternId": "Bandit_B501"
         }
       ]
     },
@@ -973,9 +793,6 @@
       "patterns": [
         {
           "patternId": "PyLintPython3_C0123"
-        },
-        {
-          "patternId": "PyLintPython3_C0200"
         },
         {
           "patternId": "PyLintPython3_E0100"
@@ -1146,31 +963,13 @@
           "patternId": "PyLintPython3_E1306"
         },
         {
-          "patternId": "PyLintPython3_R0202"
-        },
-        {
-          "patternId": "PyLintPython3_R0203"
-        },
-        {
           "patternId": "PyLintPython3_W0101"
         },
         {
           "patternId": "PyLintPython3_W0102"
         },
         {
-          "patternId": "PyLintPython3_W0104"
-        },
-        {
-          "patternId": "PyLintPython3_W0105"
-        },
-        {
           "patternId": "PyLintPython3_W0106"
-        },
-        {
-          "patternId": "PyLintPython3_W0107"
-        },
-        {
-          "patternId": "PyLintPython3_W0108"
         },
         {
           "patternId": "PyLintPython3_W0109"
@@ -1200,19 +999,10 @@
           "patternId": "PyLintPython3_W0233"
         },
         {
-          "patternId": "PyLintPython3_W0404"
-        },
-        {
           "patternId": "PyLintPython3_W0410"
         },
         {
           "patternId": "PyLintPython3_W0601"
-        },
-        {
-          "patternId": "PyLintPython3_W0602"
-        },
-        {
-          "patternId": "PyLintPython3_W0604"
         },
         {
           "patternId": "PyLintPython3_W0611"
@@ -1297,546 +1087,7 @@
           "patternId": "Prospector_profile-validator"
         },
         {
-          "patternId": "Prospector_pycodestyle"
-        },
-        {
-          "patternId": "Prospector_pydocstyle"
-        },
-        {
           "patternId": "Prospector_pyflakes"
-        }
-      ]
-    },
-    {
-      "toolId": "jackson",
-      "patterns": [
-        {
-          "patternId": "jackson_duplicate-keys"
-        },
-        {
-          "patternId": "jackson_parse-error"
-        }
-      ]
-    },
-    {
-      "toolId": "spectral",
-      "patterns": [
-        {
-          "patternId": "spectral_asyncapi-3-channel-no-empty-parameter"
-        },
-        {
-          "patternId": "spectral_asyncapi-3-channel-no-query-nor-fragment"
-        },
-        {
-          "patternId": "spectral_asyncapi-3-channel-no-trailing-slash"
-        },
-        {
-          "patternId": "spectral_asyncapi-3-document-resolved"
-        },
-        {
-          "patternId": "spectral_asyncapi-3-document-unresolved"
-        },
-        {
-          "patternId": "spectral_asyncapi-3-headers-schema-type-object"
-        },
-        {
-          "patternId": "spectral_asyncapi-3-operation-description"
-        },
-        {
-          "patternId": "spectral_asyncapi-3-operation-security"
-        },
-        {
-          "patternId": "spectral_asyncapi-3-payload-unsupported-schemaFormat"
-        },
-        {
-          "patternId": "spectral_asyncapi-3-server-no-empty-variable"
-        },
-        {
-          "patternId": "spectral_asyncapi-channel-no-empty-parameter"
-        },
-        {
-          "patternId": "spectral_asyncapi-channel-no-query-nor-fragment"
-        },
-        {
-          "patternId": "spectral_asyncapi-channel-no-trailing-slash"
-        },
-        {
-          "patternId": "spectral_asyncapi-channel-parameters"
-        },
-        {
-          "patternId": "spectral_asyncapi-headers-schema-type-object"
-        },
-        {
-          "patternId": "spectral_asyncapi-latest-version"
-        },
-        {
-          "patternId": "spectral_asyncapi-operation-description"
-        },
-        {
-          "patternId": "spectral_asyncapi-operation-operationId"
-        },
-        {
-          "patternId": "spectral_asyncapi-operation-security"
-        },
-        {
-          "patternId": "spectral_asyncapi-payload"
-        },
-        {
-          "patternId": "spectral_asyncapi-payload-unsupported-schemaFormat"
-        },
-        {
-          "patternId": "spectral_asyncapi-schema"
-        },
-        {
-          "patternId": "spectral_asyncapi-schema-default"
-        },
-        {
-          "patternId": "spectral_asyncapi-schema-examples"
-        },
-        {
-          "patternId": "spectral_asyncapi-server-no-empty-variable"
-        },
-        {
-          "patternId": "spectral_asyncapi-servers"
-        },
-        {
-          "patternId": "spectral_asyncapi-server-security"
-        },
-        {
-          "patternId": "spectral_asyncapi-server-variables"
-        },
-        {
-          "patternId": "spectral_asyncapi-unused-components-schema"
-        },
-        {
-          "patternId": "spectral_asyncapi-unused-components-server"
-        },
-        {
-          "patternId": "spectral_no-eval-in-markdown"
-        },
-        {
-          "patternId": "spectral_no-script-tags-in-markdown"
-        },
-        {
-          "patternId": "spectral_oas2-anyOf"
-        },
-        {
-          "patternId": "spectral_oas2-api-host"
-        },
-        {
-          "patternId": "spectral_oas2-api-schemes"
-        },
-        {
-          "patternId": "spectral_oas2-discriminator"
-        },
-        {
-          "patternId": "spectral_oas2-host-trailing-slash"
-        },
-        {
-          "patternId": "spectral_oas2-oneOf"
-        },
-        {
-          "patternId": "spectral_oas2-operation-formData-consume-check"
-        },
-        {
-          "patternId": "spectral_oas2-operation-security-defined"
-        },
-        {
-          "patternId": "spectral_oas2-schema"
-        },
-        {
-          "patternId": "spectral_oas2-unused-definition"
-        },
-        {
-          "patternId": "spectral_oas2-valid-media-example"
-        },
-        {
-          "patternId": "spectral_oas2-valid-schema-example"
-        },
-        {
-          "patternId": "spectral_oas3-api-servers"
-        },
-        {
-          "patternId": "spectral_oas3-callbacks-in-callbacks"
-        },
-        {
-          "patternId": "spectral_oas3-operation-security-defined"
-        },
-        {
-          "patternId": "spectral_oas3-schema"
-        },
-        {
-          "patternId": "spectral_oas3-unused-component"
-        },
-        {
-          "patternId": "spectral_operation-description"
-        },
-        {
-          "patternId": "spectral_operation-operationId"
-        },
-        {
-          "patternId": "spectral_operation-parameters"
-        },
-        {
-          "patternId": "spectral_operation-success-response"
-        },
-        {
-          "patternId": "spectral_operation-tag-defined"
-        },
-        {
-          "patternId": "spectral_operation-tags"
-        },
-        {
-          "patternId": "spectral_path-declarations-must-exist"
-        },
-        {
-          "patternId": "spectral_path-keys-no-trailing-slash"
-        },
-        {
-          "patternId": "spectral_path-not-include-query"
-        },
-        {
-          "patternId": "spectral_path-params"
-        }
-      ]
-    },
-    {
-      "toolId": "Checkov",
-      "patterns": [
-        {
-          "patternId": "Checkov_CKV_BITBUCKET_1"
-        },
-        {
-          "patternId": "Checkov_CKV_GITHUB_1"
-        },
-        {
-          "patternId": "Checkov_CKV_GITHUB_10"
-        },
-        {
-          "patternId": "Checkov_CKV_GITHUB_11"
-        },
-        {
-          "patternId": "Checkov_CKV_GITHUB_12"
-        },
-        {
-          "patternId": "Checkov_CKV_GITHUB_13"
-        },
-        {
-          "patternId": "Checkov_CKV_GITHUB_14"
-        },
-        {
-          "patternId": "Checkov_CKV_GITHUB_15"
-        },
-        {
-          "patternId": "Checkov_CKV_GITHUB_16"
-        },
-        {
-          "patternId": "Checkov_CKV_GITHUB_17"
-        },
-        {
-          "patternId": "Checkov_CKV_GITHUB_18"
-        },
-        {
-          "patternId": "Checkov_CKV_GITHUB_19"
-        },
-        {
-          "patternId": "Checkov_CKV_GITHUB_2"
-        },
-        {
-          "patternId": "Checkov_CKV_GITHUB_20"
-        },
-        {
-          "patternId": "Checkov_CKV_GITHUB_21"
-        },
-        {
-          "patternId": "Checkov_CKV_GITHUB_22"
-        },
-        {
-          "patternId": "Checkov_CKV_GITHUB_23"
-        },
-        {
-          "patternId": "Checkov_CKV_GITHUB_26"
-        },
-        {
-          "patternId": "Checkov_CKV_GITHUB_27"
-        },
-        {
-          "patternId": "Checkov_CKV_GITHUB_28"
-        },
-        {
-          "patternId": "Checkov_CKV_GITHUB_3"
-        },
-        {
-          "patternId": "Checkov_CKV_GITHUB_4"
-        },
-        {
-          "patternId": "Checkov_CKV_GITHUB_5"
-        },
-        {
-          "patternId": "Checkov_CKV_GITHUB_6"
-        },
-        {
-          "patternId": "Checkov_CKV_GITHUB_7"
-        },
-        {
-          "patternId": "Checkov_CKV_GITHUB_8"
-        },
-        {
-          "patternId": "Checkov_CKV_GITHUB_9"
-        },
-        {
-          "patternId": "Checkov_CKV_GITLAB_1"
-        },
-        {
-          "patternId": "Checkov_CKV_OPENAPI_1"
-        },
-        {
-          "patternId": "Checkov_CKV_OPENAPI_10"
-        },
-        {
-          "patternId": "Checkov_CKV_OPENAPI_11"
-        },
-        {
-          "patternId": "Checkov_CKV_OPENAPI_12"
-        },
-        {
-          "patternId": "Checkov_CKV_OPENAPI_13"
-        },
-        {
-          "patternId": "Checkov_CKV_OPENAPI_14"
-        },
-        {
-          "patternId": "Checkov_CKV_OPENAPI_15"
-        },
-        {
-          "patternId": "Checkov_CKV_OPENAPI_16"
-        },
-        {
-          "patternId": "Checkov_CKV_OPENAPI_17"
-        },
-        {
-          "patternId": "Checkov_CKV_OPENAPI_18"
-        },
-        {
-          "patternId": "Checkov_CKV_OPENAPI_19"
-        },
-        {
-          "patternId": "Checkov_CKV_OPENAPI_2"
-        },
-        {
-          "patternId": "Checkov_CKV_OPENAPI_20"
-        },
-        {
-          "patternId": "Checkov_CKV_OPENAPI_21"
-        },
-        {
-          "patternId": "Checkov_CKV_OPENAPI_3"
-        },
-        {
-          "patternId": "Checkov_CKV_OPENAPI_4"
-        },
-        {
-          "patternId": "Checkov_CKV_OPENAPI_5"
-        },
-        {
-          "patternId": "Checkov_CKV_OPENAPI_6"
-        },
-        {
-          "patternId": "Checkov_CKV_OPENAPI_7"
-        },
-        {
-          "patternId": "Checkov_CKV_OPENAPI_8"
-        },
-        {
-          "patternId": "Checkov_CKV_OPENAPI_9"
-        },
-        {
-          "patternId": "Checkov_CKV_SECRET_1"
-        },
-        {
-          "patternId": "Checkov_CKV_SECRET_11"
-        },
-        {
-          "patternId": "Checkov_CKV_SECRET_12"
-        },
-        {
-          "patternId": "Checkov_CKV_SECRET_13"
-        },
-        {
-          "patternId": "Checkov_CKV_SECRET_14"
-        },
-        {
-          "patternId": "Checkov_CKV_SECRET_15"
-        },
-        {
-          "patternId": "Checkov_CKV_SECRET_16"
-        },
-        {
-          "patternId": "Checkov_CKV_SECRET_17"
-        },
-        {
-          "patternId": "Checkov_CKV_SECRET_18"
-        },
-        {
-          "patternId": "Checkov_CKV_SECRET_19"
-        },
-        {
-          "patternId": "Checkov_CKV_SECRET_2"
-        },
-        {
-          "patternId": "Checkov_CKV_SECRET_3"
-        },
-        {
-          "patternId": "Checkov_CKV_SECRET_4"
-        },
-        {
-          "patternId": "Checkov_CKV_SECRET_5"
-        },
-        {
-          "patternId": "Checkov_CKV_SECRET_6"
-        },
-        {
-          "patternId": "Checkov_CKV_SECRET_7"
-        },
-        {
-          "patternId": "Checkov_CKV_SECRET_8"
-        },
-        {
-          "patternId": "Checkov_CKV_SECRET_9"
-        }
-      ]
-    },
-    {
-      "toolId": "markdownlint",
-      "patterns": [
-        {
-          "patternId": "markdownlint_MD001"
-        },
-        {
-          "patternId": "markdownlint_MD003"
-        },
-        {
-          "patternId": "markdownlint_MD004"
-        },
-        {
-          "patternId": "markdownlint_MD005"
-        },
-        {
-          "patternId": "markdownlint_MD007"
-        },
-        {
-          "patternId": "markdownlint_MD010"
-        },
-        {
-          "patternId": "markdownlint_MD011"
-        },
-        {
-          "patternId": "markdownlint_MD012"
-        },
-        {
-          "patternId": "markdownlint_MD014"
-        },
-        {
-          "patternId": "markdownlint_MD018"
-        },
-        {
-          "patternId": "markdownlint_MD019"
-        },
-        {
-          "patternId": "markdownlint_MD020"
-        },
-        {
-          "patternId": "markdownlint_MD021"
-        },
-        {
-          "patternId": "markdownlint_MD022"
-        },
-        {
-          "patternId": "markdownlint_MD023"
-        },
-        {
-          "patternId": "markdownlint_MD024"
-        },
-        {
-          "patternId": "markdownlint_MD025"
-        },
-        {
-          "patternId": "markdownlint_MD026"
-        },
-        {
-          "patternId": "markdownlint_MD027"
-        },
-        {
-          "patternId": "markdownlint_MD028"
-        },
-        {
-          "patternId": "markdownlint_MD029"
-        },
-        {
-          "patternId": "markdownlint_MD030"
-        },
-        {
-          "patternId": "markdownlint_MD032"
-        },
-        {
-          "patternId": "markdownlint_MD033"
-        },
-        {
-          "patternId": "markdownlint_MD034"
-        },
-        {
-          "patternId": "markdownlint_MD035"
-        },
-        {
-          "patternId": "markdownlint_MD036"
-        },
-        {
-          "patternId": "markdownlint_MD037"
-        },
-        {
-          "patternId": "markdownlint_MD038"
-        },
-        {
-          "patternId": "markdownlint_MD039"
-        },
-        {
-          "patternId": "markdownlint_MD042"
-        },
-        {
-          "patternId": "markdownlint_MD044"
-        },
-        {
-          "patternId": "markdownlint_MD045"
-        },
-        {
-          "patternId": "markdownlint_MD046"
-        },
-        {
-          "patternId": "markdownlint_MD048"
-        },
-        {
-          "patternId": "markdownlint_MD049"
-        },
-        {
-          "patternId": "markdownlint_MD050"
-        },
-        {
-          "patternId": "markdownlint_MD051"
-        },
-        {
-          "patternId": "markdownlint_MD052"
-        },
-        {
-          "patternId": "markdownlint_MD053"
-        },
-        {
-          "patternId": "markdownlint_MD054"
-        },
-        {
-          "patternId": "markdownlint_MD055"
-        },
-        {
-          "patternId": "markdownlint_MD056"
         }
       ]
     }
